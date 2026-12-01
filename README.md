@@ -11,6 +11,12 @@ I build **reliable, production-ready software**, from APIs and enterprise system
 
 I’m particularly interested in the shift toward **agentic software development**: using coding agents not just for code generation, but across planning, implementation, testing, debugging, evaluation, documentation, and maintenance.
 
+## Open Source Highlights
+
+* 📘 **[GitHub Docs](https://github.com/github/docs)** (21k+ stars upstream) — identified a gap in the GitHub Releases documentation ([issue #31147](https://github.com/github/docs/issues/31147)) and shipped the [merged fix](https://github.com/github/docs/pull/31352), clarifying that GitHub automatically includes source-code archives with every release.
+* 💜 **[.NET Docs](https://github.com/dotnet/docs)** (4.7k+ stars upstream) — shipped **26 merged documentation contributions** across [.NET Docs](https://github.com/dotnet/docs) and [.NET Desktop Docs](https://github.com/dotnet/docs-desktop), improving C# language and compiler guidance, LINQ examples, and WPF documentation. [View merged contributions](https://github.com/search?q=org%3Adotnet+author%3Abigboybamo+is%3Apr+is%3Amerged&type=pullrequests).
+* 🧩 **[Shesha Docs](https://github.com/shesha-io/docs.shesha)** — updated the Rich Text Editor documentation across 12 files to match framework changes in [merged PR #109](https://github.com/shesha-io/docs.shesha/pull/109).
+
 **AI & Agentic Development**
 
 * Working with **Claude Code, OpenAI Codex, Gemini, Kilo Code, Cursor, Hermes Agent, and Antigravity**
